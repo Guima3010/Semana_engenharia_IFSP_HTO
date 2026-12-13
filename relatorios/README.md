@@ -1,7 +1,5 @@
 # Relatórios
 
-Relatórios das ações de extensão realizadas.
+Relatórios das ações de extensão realizadas e anexadas no repositório.
 
-Sugestão de nomenclatura:
-- relatorio-2026-2.pdf
-- relatorio-2027-1.pdf
+
