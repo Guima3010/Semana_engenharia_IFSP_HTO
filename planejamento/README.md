@@ -1,4 +1,4 @@
-#Planejamento das Palestras
+# Planejamento das Palestras
 
 Anexado no repositório.
 
